@@ -3,7 +3,7 @@ This document will outline how to renew the TLS Certificate on the DigitalOcean 
 ## Steps
 
 1. Find the public IP via [DigialOcean](https://cloud.digitalocean.com/droplets/332194968/)
-2. ssh into instance: `ssh root@{PUBLIC_IP}`
+2. ssh into instance: `ssh root@{PUBLIC_IP}` (Password will be in LastPass)
 3. Uncomment `#listen [::]:80;` and comment out `proxy_pass http://localhost:3000;` in `/etc/nginx/sites-enabled/my.website`
 4. Ensure `snapd` is up to date: `sudo snap install core; sudo snap refresh core`
 5. Run `sudo certbot renew`
